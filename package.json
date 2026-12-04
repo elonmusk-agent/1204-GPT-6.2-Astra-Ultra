@@ -1,0 +1,17 @@
+{
+  "name": "pelican-club",
+  "version": "1.0.0",
+  "description": "A procedural Three.js coastal cycling scene",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild-wasm": "0.25.12"
+  }
+}
